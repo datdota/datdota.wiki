@@ -1,4 +1,3 @@
-## Welcome
 Hey there. You're probably here because you need some help in getting data out of datdota, or you want to help contribute to datdota!
 
 This Wiki is here to help you (and others) find solutions, so do consider coming back here when you solve an annoying problem to write it up for other stats enthusiasts who might run into the same problems as you!
