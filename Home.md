@@ -6,4 +6,4 @@ This Wiki is here to help you (and others) find solutions, so do consider coming
 
 Some people might prefer being part of the datdota discord community. The chat will mostly be offtopic, senseless, random discussions, and also will be a place to help out people having problems with the site.
 
-Link: https://discord (dot) gg (forward-slash) Rp5e3sc
+Link: https://discord (dot) gg (forward-slash) datdota
