@@ -1,0 +1,6 @@
+We have 4 filterable tiers of league on datdota. Depending on the sample size of the data available, you might want to adjust which tiers are available to get a more appropriate sample size.
+
+* Amateur" (tier 4). Any ticketed event that's marked as amateur and features random mish-mashes of players. These are discarded almost immediately. The data is often junky. All in-house leagues are moved to this category.
+* "Premium" (tier 1). These are (relative to the time of course) highly prestigious events, and 90%+ of these have LAN finals.
+* "Professional" (tier 2). These are events which historically we'd consider (along with premium) as our dataset in datdota (since early 2013 to early 2016, datdota only ever parsed these replays). They're events which feature a high number, or a high proportion of professional "known" teams, and generally feature substantial prize money.
+* "Semi-pro" (tier 3) are the events that fill the gap between "professional" and "amateur". They're events with some prize money/reward, possibly featuring some known/professional teams but not enough to warrant being 'professional.
