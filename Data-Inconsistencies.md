@@ -1,4 +1,6 @@
-What are some of the main reasons why there could be a difference between the data shown on datdota, and reality? And, where possible, how can we fix this?
+What are some of the main reasons why there could be a difference between the data shown on datdota, and reality? And, where possible, how can we fix this? First let's look at a rough data functionality timeline:
+
+![](https://raw.githubusercontent.com/datdota/datdota/master/images/functionality_timeline.png)
 
 ### Valve modified/deleted some data in the WebAPI
 
